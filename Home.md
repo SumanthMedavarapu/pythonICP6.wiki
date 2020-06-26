@@ -16,6 +16,8 @@ We converted all columns to 2 dimensional array using PCA as shown below
 
 ![](https://github.com/SumanthMedavarapu/pythonICP6/blob/master/output/3.JPG)
 
+After finding PCA,we applied K means algorithm to it by passing no of clusters as 3, and then find the Silhouette score 
+
 ![](https://github.com/SumanthMedavarapu/pythonICP6/blob/master/output/4.JPG)
 
 
