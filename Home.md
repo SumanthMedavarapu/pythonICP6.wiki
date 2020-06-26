@@ -16,13 +16,13 @@ We converted all columns to 2 dimensional array using PCA as shown below
 
 ![](https://github.com/SumanthMedavarapu/pythonICP6/blob/master/output/3.JPG)
 
-After finding PCA,we applied K means algorithm to it by passing no of clusters as 3, and then find the Silhouette score 
+After finding PCA,we applied K means algorithm to it by passing no of clusters as 3, and then find the Silhouette score.Silhouette score is defined from range [-1,1]. 
 
 ![](https://github.com/SumanthMedavarapu/pythonICP6/blob/master/output/4.JPG)
 
 
 
-All scores are togetherly displayed here.
+All scores are togetherly displayed here.We can observe below after applying feature scaling and pca ,Silhouette score got decreased after applying kmeans algorithm to it
 
 ![](https://github.com/SumanthMedavarapu/pythonICP6/blob/master/output/6.JPG)
 
