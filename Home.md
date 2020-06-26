@@ -1,16 +1,18 @@
 In this module,we have done with feature scaling,k means clustering,PCA 
+Here we have imported all modules and removed null values with mean and then given range 11,and checking kmeans inertia and plotted in graph  
 
 
 ![](https://github.com/SumanthMedavarapu/pythonICP6/blob/master/output/1.JPG)
 
-Use the elbow method to find a good number of clusters with the K-Means algorithm
-
-Used Elbow method to determine number of clusters as we can see in diagram below that curve started linera from point 3 so we considered number of clusters as 3. Screenshot is attached below showing plot.
+Using elbow method ,we can find a good number of clusters with the K-Means algorithm.
+ Screenshot is attached below showing plot.we can see in the  graph, no of clusters are 3.
 
 
 ![](https://github.com/SumanthMedavarapu/pythonICP6/blob/master/output/5.JPG)
 
 ![](https://github.com/SumanthMedavarapu/pythonICP6/blob/master/output/2.JPG)
+
+We converted all columns to 2 dimensional array using PCA as shown below
 
 ![](https://github.com/SumanthMedavarapu/pythonICP6/blob/master/output/3.JPG)
 
